@@ -7,3 +7,6 @@ variable f1 {
 					default = "abc.txt"
 					type = string
 				}
+output test1{
+value = local_file.res1.id
+}
